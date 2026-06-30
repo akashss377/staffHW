@@ -1,0 +1,11 @@
+a {
+    text-decoration: none;
+    color: rgb(17, 90, 200);
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 2px 2px 5px gray;
+}
+a:hover{
+    color: red;
+}
